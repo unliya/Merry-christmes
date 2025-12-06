@@ -1,0 +1,7 @@
+{
+  "name": "Grand Luxury Interactive Tree",
+  "description": "A cinematic, interactive 3D Christmas experience controlled by hand gestures. High-end visual style with dynamic particle systems.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
